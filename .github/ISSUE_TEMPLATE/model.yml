@@ -1,0 +1,22 @@
+name: Query model discrepancy
+description: Report a bounded size-query model discrepancy
+title: "[Model] "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Revision, browser and viewport
+    validations:
+      required: true
+  - type: textarea
+    id: pair
+    attributes:
+      label: Width A, width B, cap, expected and observed mode/geometry
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal synthetic reproduction
+    validations:
+      required: true
