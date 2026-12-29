@@ -57,3 +57,22 @@ The model tests enumerate all 381 legal widths and 145,161 independent width pai
 This is a deliberately bounded horizontal writing mode specimen lesson, not a full CSS query interpreter. No style queries, scroll-state queries, block-size containment, nested size-query hierarchy, physical materials, accessibility certification, browser compatibility guarantee or engineering sizing. The page shell uses a normal viewport media query for stacking the main columns; specimens alone respond to their local inline-size query. The small viewport cap may prevent gallery mode. The saved recipe remains explicit if viewport shrinkage limits its current rendered version.
 
 Original assets and text are source-authored for this issue. External references are optional reading, not imported assets. No Framer template is embedded or copied, and no association with any designer, W3C, GitHub or Framer is claimed. No new package publication, license or release is implied.
+
+## Verified deployment receipt · 29 December 2026
+
+[Source revision 0d7d1d8](https://github.com/brajesh31-dev/container-query-specimen-room/commit/0d7d1d8da2ed0d7df63940507057dc0fe20a4cbc) passed four Node model suites and all eight real Chromium journeys in the [Pages workflow](https://github.com/brajesh31-dev/container-query-specimen-room/actions/runs/52635382893) (320,390,768,1440 CSS pixels under both motion settings). [CodeQL](https://github.com/brajesh31-dev/container-query-specimen-room/actions/runs/52635382819) extracted all four tracked JavaScript files and two workflow files and uploaded both analyses. Four displayed security alert lists showed zero open findings at review; this is not a guarantee against all defects. Independent tests of the published model passed 404,310 assertions covering 145,161 independent width pairs, 37,926 capped width pairs and 105 history steps.
+
+A separate deployed-browser session at the same 1,363 CSS-pixel viewport independently changed the two containers. Actual measured flex direction, art/copy widths, spacing and title size matched these observed boundary transitions:
+
+| Room width (px) | Direction | Actual art / copy widths (px) | Gap / title (px) |
+|---:|---|---:|---:|
+| 200 (opening A) | column | 176 / 176 | 10 / 18 |
+| 239 (B after ArrowLeft) | column | 215 / 215 | 10 / 18 |
+| 240 (B after ArrowRight) | row | 84 / 122 | 10 / 18 |
+| 359 (A) | row | 84 / 241 | 10 / 18 |
+| 360 (A after ArrowRight) | row | 120 / 200 | 16 / 23 |
+| 361 (B draft) | row | 120 / 201 | 16 / 23 |
+
+Changing A to 360 did not alter B's 240-pixel study layout; Apply saved 360 / 240. Changing B's draft to 361 likewise left A unchanged. Restore returned B to 240, Undo returned the applied opening 200 / 240 pair, and Reset cleared history. No document horizontal overflow or application errors were observed in the deployed session. These are measured CSS pixels and scope-specific native container queries, not physical dimensions.
+
+[Open the deployed specimen bench](https://brajesh31-dev.github.io/container-query-specimen-room/lab.html).
