@@ -1,0 +1,5 @@
+# Contributing
+
+Open a focused report with the exact viewport, measured stage cap, pair of native widths, expected mode and actual computed geometry, and browser version. Keep changes small and conceptually useful. Preserve both independent containers and actual @container behavior: no simulated class flips, fixed demo screenshots or JS-generated fake geometry. The model and CSS should be independent implementations with explicit thresholds and padding. Any new threshold requires both exact inclusive-boundary oracle and actual browser geometry tests. Maintain keyboard, focus and no-motion operation; don't alter history silently.
+
+Use original source and vector artwork only. Do not copy reference templates or add unrelated third-party resources. Run npm test and eight browser journeys with existing Chrome, verify links and pages, then report actual outcomes. Add documentation for changed behavior and limitations, not generic claims. No extra workflow privileges, suppression of legitimate errors, unnecessary dependencies or unauthorized package/license changes.
