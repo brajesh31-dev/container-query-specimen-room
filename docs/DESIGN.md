@@ -1,0 +1,9 @@
+# Editorial design language
+
+The visual identity treats CSS layout as an exhibition of paper objects. Cream field, oxide accents, dark brown-black type, uncoated paper strokes and generous negative space. Large serif headings, compact monospaced plate numbers, thin archive lines. The archive includes Cleft (folded terracotta planes), Timber (interrupted dark ribs), Lumen (overlapping ochre bands). All vectors use a consistent320×288 field, original abstract silhouettes and hand-authored shadows. They are not photographs or real fabricated parts.
+
+The homepage title and one specimen form an asymmetrical spread. The bench places independent rooms in a vertical sequence so even narrow viewports can compare modes without squeezing two cards side by side. The settings rail is separate, with applied record clearly named. Mobile stacks the rail. This broad viewport arrangement is media-query responsive; native specimen changes are exclusively container-query based. Each measured width is visibly presented through the actual room frame. Compact is stacked; Study uses a narrow side image and copy; Gallery expands art and type at the higher threshold.
+
+Actual geometry is the expressive device. No dramatic motion or simulated cards; the small color transition is suppressed in reduced motion. Color is secondary to labels, mode and geometry receipts. An outline marks the room without adding border width. The same meaningful plate forms appear in archive at larger sizes.
+
+One official Framer marketplace listing was reviewed for high-level editorial image/text hierarchy and restrained spacing only. No template source, wording, sequence, fonts or artwork have been reused. This project is distinct from the prior resizing and grid-fit projects; it changes native descendant layout according to independent ancestor query thresholds, not track count or user-driven resize handle.
