@@ -1,0 +1,22 @@
+name: Native interface behavior
+description: Report keyboard, local query, history or accessibility behavior
+title: "[Interface] "
+body:
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, viewport and motion setting
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Exact controls and action sequence
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed behavior, with synthetic values only
+    validations:
+      required: true
